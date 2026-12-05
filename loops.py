@@ -14,4 +14,4 @@ while num <= 10:
     total_sum += num
     num += 1
 
-print(f"The sum of numbers from 1 to 10 is: {total_sum}")
+print(f"The sum of numbers from 1 to 20 is: {total_sum}")
