@@ -14,7 +14,7 @@ class Animal(ABC):                       # A: the parent class; (ABC) lets Pytho
 
     # Step 4: Make speak() abstract
     @abstractmethod
-    def speak(self):                     # every child must write its own version
+    def speak(self):                    
         pass
 
 
