@@ -7,7 +7,7 @@ screen.bgcolor("lightblue")
 artist = turtle.Turtle()
 artist.shape("turtle")
 
-movement_speed = 50
+movement_speed = 10
 artist.speed(movement_speed)
 
 
